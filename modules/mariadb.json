@@ -16,8 +16,8 @@
     "sources": [
         {
             "type": "archive",
-            "url": "https://github.com/mariadb-corporation/mariadb-connector-c/archive/refs/tags/v3.3.17.tar.gz",
-            "sha256": "963ae98462c8937e307d577dfa42a019fb8a0c273b53d83f9af602c04f946503"
+            "url": "https://github.com/mariadb-corporation/mariadb-connector-c/archive/refs/tags/v3.3.21.tar.gz",
+            "sha256": "828a1b2d0409d08339051a2cf25fb49e296d835ade8115011baaa5b7857e8138"
         }
     ]
 }
